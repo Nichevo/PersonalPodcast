@@ -1,0 +1,19 @@
+name = "personal-podcast"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Free plan is fine. After `npx wrangler deploy`, add a custom domain such as
+# podcast.<your-domain> in the Cloudflare dashboard (Workers > personal-podcast > Settings > Domains).
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "personal-podcast"
+
+[vars]
+SHOW_TITLE = "Deep Walks"
+SHOW_AUTHOR = "Maya and Tom"
+SHOW_DESCRIPTION = "A private, deeply researched two-host podcast made for one listener."
+
+# The secret path token is NOT stored here (this repo is public). Set it once with:
+#   npx wrangler secret put FEED_TOKEN
+# Then subscribe in Pocket Casts to https://podcast.<your-domain>/<FEED_TOKEN>/feed.xml

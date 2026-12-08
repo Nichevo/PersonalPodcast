@@ -1,0 +1,33 @@
+Maya: So my dog stopped dead on our walk this morning. Nose down, completely frozen, for about forty seconds. On a patch of grass that looked like every other patch of grass.
+Tom: And you'll never know what was there.
+Maya: Never. But it got me thinking. If she can read a patch of grass like a newspaper, can dogs really smell when we're sick? Because there are headlines about dogs sniffing out cancer, diabetes, Covid...
+Tom: Right, and this is one of those stories where the headline is about half true, and the half that isn't true is actually the more interesting part.
+Maya: Okay, start with the true half.
+Tom: The nose itself is genuinely extraordinary. The figure you usually hear is around three hundred million smell receptors in a dog, against maybe five or six million in us. And they sniff differently. When a dog breathes out, the air leaves through those little slits at the side of the nose, so it doesn't blow away the scent it's trying to read.
+Maya: Oh, that's why the nose has that shape.
+Tom: Partly, yes. And a big chunk of the dog brain is given over to processing smell. So the raw hardware isn't in question.
+Maya: And disease has a smell?
+Tom: Disease changes your chemistry, and some of those changes leave your body as tiny amounts of gas. In breath, sweat, urine. The idea is that a dog can learn the pattern.
+Maya: So does it work? Give me a number.
+Tom: The best-designed numbers come from Covid, oddly, because so many groups tested it at once. A twenty twenty-three review pulled together twenty-seven studies from fifteen countries. The handful with the lowest risk of bias found dogs caught somewhere between eighty-one and ninety-seven percent of infected people.
+Maya: Hang on, that's as good as some rapid tests.
+Tom: In the lab, yes. And here's where the other half of the headline comes in.
+Maya: I knew there'd be a catch.
+Tom: Dogs are brilliant at learning exactly what you reward. Not always what you meant to reward. In one study the dogs looked great until the researchers added samples from a different hospital. Accuracy at rejecting healthy samples dropped from about eighty-eight percent to sixty-seven.
+Maya: Why?
+Tom: Because the dogs had partly learned the smell of how the samples were handled. A test strip that had been dipped in the sick people's urine. They'd learned the paperwork, not the disease.
+Maya: Ha. That's very dog.
+Tom: It's very dog. And it's why the good studies are double blind. If the handler knows which sample is positive, the dog can read the handler.
+Maya: Okay, but I'm going to push back here. Even if it's not perfect, a dog can screen hundreds of people in an hour. At an airport, at a concert. You don't need it to be perfect, you need it to be a fast first filter, and then you do a proper test on whoever it flags.
+Tom: That's the strongest version of the case, and I half agree. But think about what happens in a crowd where almost nobody is sick.
+Maya: Go on.
+Tom: Say one person in a hundred has it. Even a very good dog will flag some healthy people by mistake. When there are ninety-nine healthy people for every sick one, those mistakes pile up. In one real-world style deployment, only about twenty-eight percent of the people the dogs flagged were actually positive.
+Maya: So seven in ten alerts were false alarms.
+Tom: Roughly. Which is fine if the follow-up is a quick swab. It's not fine if the follow-up is a frightening conversation about cancer.
+Maya: Right. So the dog is a smoke alarm, not a diagnosis.
+Tom: That's a better way of putting it than anything in the papers, honestly.
+Maya: I'll take that. But let me hold on to one thing. The fact that it works at all means there is a smell of disease. That's the real prize, isn't it? If dogs can find it, a machine could be built to find it.
+Tom: That's where a lot of researchers think this goes. The dog becomes the proof that the signal exists. The question is whether an electronic nose can ever match the dog, and nobody knows yet.
+Maya: Which means for now, the best disease detector we've got might be lying on my couch.
+Tom: Asleep. Ignoring you.
+Maya: Obviously.

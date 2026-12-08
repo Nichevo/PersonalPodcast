@@ -1,0 +1,11 @@
+config.toml
+episodes/*
+!episodes/.gitkeep
+voices/
+*.wav
+*.mp3
+.venv/
+__pycache__/
+worker/node_modules/
+worker/.wrangler/
+.dev.vars

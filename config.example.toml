@@ -1,0 +1,43 @@
+# Copy to config.toml (git-ignored) and edit. Everything here is free to run.
+
+[claude]
+command = "claude"     # Claude Code, logged in with your Claude subscription
+model = "opus"         # "opus" for best scripts, "sonnet" to save subscription usage
+
+[episode]
+minutes = 25
+
+[audio]
+ffmpeg = "ffmpeg"
+loudness_lufs = -16    # standard podcast loudness
+bitrate = "96k"
+mono = true
+# intro = "assets/intro.wav"   # optional short sting
+# outro = "assets/outro.wav"
+
+[tts]
+engine = "moss"        # which section below to use; override with --engine
+
+# Local engines on the 5090. {input} {output} {voice1} {voice2} are filled in per chunk.
+# The exact commands come from D:\PersonalPodcast\SETUP.md after the models are installed.
+[tts.moss]
+format = "tags"        # [S1]Maya's line[S2]Tom's line
+speaker_offset = 1
+chunk_turns = 0        # 0 = whole script in one pass (MOSS-TTSD handles up to ~60 min)
+voice_maya = ""        # optional reference clip for a consistent voice, e.g. "voices/maya.wav"
+voice_tom = ""
+cwd = 'D:\PersonalPodcast\MOSS-TTSD'
+command = 'D:\PersonalPodcast\MOSS-TTSD\.venv\Scripts\python.exe TODO_FROM_SETUP_MD --input {input} --output {output}'
+
+[tts.vibevoice]
+format = "speaker_lines"   # Speaker 1: ... / Speaker 2: ...
+speaker_offset = 1
+chunk_turns = 0            # VibeVoice 7B handles up to ~45 min
+voice_maya = ""
+voice_tom = ""
+cwd = 'D:\PersonalPodcast\VibeVoice'
+command = 'D:\PersonalPodcast\VibeVoice\.venv\Scripts\python.exe TODO_FROM_SETUP_MD --txt_path {input} --output {output}'
+
+[publish]
+enabled = false            # turn on once the Worker is deployed (see README)
+bucket = "personal-podcast"
