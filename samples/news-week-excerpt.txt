@@ -1,9 +1,9 @@
-Maya: It's the eighteenth of December, and this is the week in science, in about five minutes. Tom, three stories. You pick the order.
+Maya: It's the eighteenth of December, and this is the month in science so far, in about five minutes. Tom, three stories. You pick the order.
 Tom: Fusion first, because it's the one with the biggest headline and the most fine print.
 Maya: Of course it is. Go.
-Tom: A Shanghai company called Energy Singularity says its reactor, a tokamak called H H seventy, held a stable plasma for three hours and nine minutes. Eleven thousand, three hundred and thirty-nine seconds.
+Tom: A Shanghai company called Energy Singularity says its reactor, a tokamak called H H seventy, held a stable plasma for three hours and nine minutes. And they've since said they pushed it to about five and a half hours.
 Maya: And the previous record?
-Tom: The number people usually point to is a French machine called WEST, which managed about twenty-two minutes back in February twenty twenty-five. So on paper, this is more than eight times longer.
+Tom: Depends who you ask. The number people usually point to is a French machine called WEST, which managed about twenty-two minutes in twenty twenty-five. But a small Japanese machine ran for over five hours back in the early two thousands, so calling this a record is already an argument.
 Maya: That sounds enormous. Why aren't you excited?
 Tom: I am a bit excited. But two things. First, it's the company's own announcement. Nobody independent has checked it yet. Second, the plasma was around ten million degrees.
 Maya: Ten million degrees sounds hot enough for anything.
@@ -25,13 +25,14 @@ Tom: Right. Ask me again in five years.
 Maya: You always say that.
 Tom: And I'm always right to say it.
 Maya: Ha. Story three, and this one gets me every time. Voyager one is talking to us again.
-Tom: The oldest working spacecraft we have. Launched in nineteen seventy-seven.
-Maya: Older than both of us. It had stopped sending useful data, and this week NASA confirmed it's back to transmitting.
+Tom: Launched in nineteen seventy-seven. Its twin, Voyager two, actually left a couple of weeks earlier.
+Maya: Older than both of us. It had stopped sending useful data, and NASA has confirmed it's transmitting again.
+Tom: Engineering data, to be precise. The science instruments weren't back yet, last I saw.
 Tom: What I find remarkable is the engineering. The people fixing it are working with computers designed half a century ago, and every message takes nearly a day to get there and another day to come back.
 Maya: So you send a fix, go to bed, and find out two days later if you broke it.
 Tom: More or less. And the power is running down every year. So each of these rescues buys time, but not forever.
 Maya: I think that's what I love about it. It's not a discovery. It's just people refusing to let something go.
 Tom: Which, now I think about it, is the same story as the fusion reactor.
 Maya: Ten thousand tries, and a spacecraft from nineteen seventy-seven.
-Tom: Stubbornness. It's the theme of the week.
-Maya: That's the week. Go and look at the Roman pictures, they're worth it.
+Tom: Stubbornness. It's the theme of the month.
+Maya: That's the roundup. Go and look at the Roman pictures, they're worth it.
