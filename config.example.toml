@@ -38,6 +38,14 @@ voice_tom = ""
 cwd = 'D:\PersonalPodcast\VibeVoice'
 command = 'D:\PersonalPodcast\VibeVoice\.venv\Scripts\python.exe TODO_FROM_SETUP_MD --txt_path {input} --output {output}'
 
+[tts.kokoro]
+format = "speaker_lines"   # Speaker 1: ... / Speaker 2: ...
+speaker_offset = 1
+chunk_turns = 0            # voices turn by turn, so any length works
+# Kokoro uses named voices, not clips: change --voice1 (Maya) and --voice2 (Tom) here.
+# American: af_heart, am_michael. British: bf_emma, bm_george. Lower --speed is slower.
+command = 'PATH_TO_KOKORO_VENV\Scripts\python.exe tools\kokoro_dialogue.py --input {input} --output {output} --voice1 af_heart --voice2 am_michael --speed 0.95'
+
 [publish]
 enabled = false            # turn on once the Worker is deployed (see README)
 bucket = "personal-podcast"
